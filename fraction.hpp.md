@@ -75,7 +75,7 @@ Externally mutable
 | toDec | Converts fraction to a floating point number | 
 | simplify | Simplifies fraction | 
 
-##### std::fraction::fraction 
+#### std::fraction::fraction 
 
 (1): `fraction \<object-name\>;`<br>
 (2): `fraction \<object-name\>(long long numr, long long denr);`<br>
@@ -87,7 +87,44 @@ Externally mutable
 (2): Fraction constructor. Numerator is initialised to numr, denominator is initialised to denr. <br> 
 (3): Mixed number constructor. Quotient is initialised to quot, numerator is initialised to numr, denominator is initiialised to denr. 
 
-##### Example 
-```
+Example: 
 
 ```
+#include <fraction.hpp> 
+
+int main() {
+    sstd::fraction one;             // Constructor (1) 
+    sstd::fraction two(1, 2);       // Constructor (2) 
+    sstd::fraction three(1, 1, 2);  // Constructor (3) 
+
+    // Print each fraction as a fraction 
+    one.printFraction(); 
+    two.printFraction(); 
+    there.printFraction(); 
+
+    std::cout << "\n";  // Buffer 
+
+    // Print each fraction as a mixed number 
+    one.printMixed(); 
+    two.printMixed(); 
+    three.printMixed(); 
+
+    return 0; 
+}
+```
+
+Output: 
+
+```
+0 / 1 
+1 / 2 
+3 / 2 
+
+0, 0 / 1 
+0, 1 / 2 
+1, 1 / 2 
+```
+
+##### Exceptions 
+
+Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 when created with constructor. 
