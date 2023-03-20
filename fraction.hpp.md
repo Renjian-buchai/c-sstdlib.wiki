@@ -1,6 +1,4 @@
-# fraction.hpp
-
-## Introduction 
+# Introduction 
 
 Header for fraction handling.
 
@@ -32,20 +30,20 @@ Things to implement in the future:
 - Add equivalent methods into the class itself 
 - Make a fraction type that is not externally mutable 
 
-## Table of contents 
+# Table of contents 
 
-### Classes
+## Classes
 - Fraction 
 
-### Functions 
+## Functions 
 - fractionAdd 
 - fractionSub
 - fractionMult
 - fractionDiv
 
-## Classes 
+# Classes 
 
-### sstd::fraction 
+## sstd::fraction 
 
 `class fraction;` 
 
@@ -53,7 +51,7 @@ Fractions are rational numbers. They are comprised of a numerator, and a denomin
 
 Note: Fractions are, by default, in fractional form. They are occasionally coined improper fractions when the fraction's numerator is greater than the fraction's denominator. The umbrella term: 'fractional form' refers to all fractions, improper or not. 
 
-#### Properties
+### Properties
 
 Precise non-integral calculations 
 - Mentioned above. Calculations are more accurate due to fewer floating point calculations. 
@@ -64,10 +62,10 @@ Slower calculations
 Externally mutable 
 - Attributes of the class can be modified and accessed externally. 
 
-#### Methods 
+### Methods 
 | Method name | Actions | 
 |---|---| 
-| (Constructor) | Constructs fraction | 
+| [(Constructor)](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#stdfractionfraction) | Constructs fraction | 
 | printMixed | Prints fraction as a mixed number | 
 | printFraction | Prints fraction in fractional form | 
 | toFraction | Converts mixed number to fractional form | 
@@ -75,7 +73,7 @@ Externally mutable
 | toDec | Converts fraction to a floating point number | 
 | simplify | Simplifies fraction | 
 
-#### std::fraction::fraction 
+### std::fraction::fraction 
 
 (1): `fraction \<object-name\>;`<br>
 (2): `fraction \<object-name\>(long long numr, long long denr);`<br>
@@ -125,6 +123,6 @@ Output:
 1, 1 / 2 
 ```
 
-Exceptions 
+Exceptions: 
 
 Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 when created with constructor. 
