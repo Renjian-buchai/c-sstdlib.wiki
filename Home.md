@@ -1,0 +1,19 @@
+# C++ Sub-standard Library Wiki
+
+Welcome to the C++ Sub-standard library wiki! 
+
+The C++ Sub-standard library is a set of header files that contain useful tools that can be included in your programs under the namespace sstd. 
+
+## Headers 
+
+The headers are placed in a strict heirarchical system. This means that the following can all be included, even the headings. Including the headings also include the header files beneath them. 
+
+> e.g.: <br>Including `Substandard` would include everything in this library; including `IO` would include everything in `IO`; and including `Math` would include everything in `Math`. 
+
+### Substandard.hpp
+- IO.hpp
+  - Output containers
+- Math.hpp
+  - fraction.hpp
+  - matrix.hpp 
+  - mathutils.hpp
