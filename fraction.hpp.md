@@ -125,6 +125,6 @@ Output:
 1, 1 / 2 
 ```
 
-##### Exceptions 
+Exceptions 
 
 Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 when created with constructor. 
