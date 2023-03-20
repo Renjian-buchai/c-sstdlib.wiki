@@ -10,10 +10,17 @@ The headers are placed in a strict heirarchical system. This means that the foll
 
 > e.g.: <br>Including `Substandard` would include everything in this library; including `IO` would include everything in `IO`; and including `Math` would include everything in `Math`. 
 
+| Legend | Meaning | 
+|---|---| 
+| #\<header-name\> | Included in all header files in category. | 
+| !\<header-name\> | Depreciated. | 
+| !\<header-name\>! | No longer supported. | 
+| \<\<header-name\>\> | Unit tests. Ignore. | 
+
 ### Substandard.hpp
 - IO.hpp
   - Output containers
 - Math.hpp
   - fraction.hpp
   - matrix.hpp 
-  - mathutils.hpp
+  - !mathutils.hpp
