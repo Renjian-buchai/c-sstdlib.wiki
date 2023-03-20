@@ -1,4 +1,4 @@
-# Fraction.hpp
+# fraction.hpp
 
 ## Introduction 
 
