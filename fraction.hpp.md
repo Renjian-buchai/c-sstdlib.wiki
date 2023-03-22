@@ -132,15 +132,15 @@ Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 wh
 
 ### sstd::fraction::toFraction
 
-#### Converts mixed number to fractional form
+Converts mixed number to fractional form
 
 Converts mixed number to fractional form. Short circuits immediately if already in fractional form. 
 
-#### Parameters 
+Parameters 
 
 Null
 
-#### Return value 
+Return value 
 
 Null
 
@@ -176,16 +176,16 @@ fraction1 contains: 1, 5/8
 fraction1 contains: 0, 13/8
 ```
 
-#### Complexity
+Complexity
 
 Constant [O(1)]
 
-#### Data races 
+Data races 
 
 If the quotient is 0 (therefore the fraction is in fractional form), short circuits. 
 Concurrently converting the fraction is safe. 
 
-#### Exception safety 
+Exception safety 
 
 No-throw guarantee: This method never throws exceptions. 
 The copy construction or assignment of the returned iterator is also guaranteed to never throw.
