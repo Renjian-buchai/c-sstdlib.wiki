@@ -132,8 +132,6 @@ Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 wh
 
 ### sstd::fraction::toFraction
 
-Converts mixed number to fractional form
-
 Converts mixed number to fractional form. Short circuits immediately if already in fractional form. 
 
 Parameters 
