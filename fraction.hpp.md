@@ -66,7 +66,7 @@ Externally mutable
 | Method name | Actions | 
 |---|---| 
 | [(Constructor)](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#stdfractionfraction) | Constructs fraction | 
-| toFraction | Converts mixed number to fractional form | 
+| [toFraction](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#sstdfractiontofraction) | Converts mixed number to fractional form | 
 | toMixed | Converts fraction to mixed number | 
 | toDec | Converts fraction to a floating point number | 
 | printMixed | Prints fraction as a mixed number | 
