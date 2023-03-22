@@ -73,13 +73,15 @@ Externally mutable
 | printFraction | Prints fraction in fractional form | 
 | simplify | Simplifies fraction | 
 
-### std::fraction::fraction 
+### sstd::fraction::fraction 
 
-(1): `fraction \<object-name\>;`<br>
-(2): `fraction \<object-name\>(long long numr, long long denr);`<br>
-     `fraction \<object-name\> = fraction(long long numr, long long denr);` <br> 
-(3): `fraction \<object-name\>(long long quot, long long numr, long long denr);`<br>
-     `fraction \<object-name\> = fraction(long long quot, long long numr, long long denr);` 
+```
+(1): fraction \<object-name\>;<br>
+(2): fraction \<object-name\>(long long numr, long long denr);<br>
+     fraction \<object-name\> = fraction(long long numr, long long denr); <br> 
+(3): fraction \<object-name\>(long long quot, long long numr, long long denr);<br>
+     fraction \<object-name\> = fraction(long long quot, long long numr, long long denr); 
+```
 
 (1): Empty fraction constructor. Numerator is initialised as 0, denominator is initialised at 1. <br>
 (2): Fraction constructor. Numerator is initialised to numr, denominator is initialised to denr. <br> 
@@ -88,6 +90,7 @@ Externally mutable
 Example: 
 
 ```
+#include <iostream> 
 #include <fraction.hpp> 
 
 int main() {
@@ -126,3 +129,63 @@ Output:
 Exceptions: 
 
 Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 when created with constructor. 
+
+### sstd::fraction::toFraction
+
+#### Converts mixed number to fractional form
+
+Converts mixed number to fractional form. Short circuits immediately if already in fractional form. 
+
+#### Parameters 
+
+Null
+
+#### Return value 
+
+Null
+
+Example: 
+```
+#include <fraction.hpp> 
+#include <iostream> 
+
+int main() {
+    sstd::fraction fraction1(1, 5, 8);  // Constructs a mixed number 1, 5/8. 
+
+    std::cout << "fraction1 contains: " 
+              << fraction1.quotient << ", " 
+              << fraction1.numerator << "/" 
+              << fraction1.denominator 
+              << std::endl; 
+
+    fraction1.toFraction();             // Converts mixed number to fraction. 
+
+    std::cout << "fraction1 contains: "      // Cannot use fraction1.printFraction()
+              << fraction1.quotient << ", "  // because this method is called 
+              << fraction1.numerator << "/"  // within. 
+              << fraction1.denominator;        
+
+    return; 
+}
+```
+
+Output: 
+
+```
+fraction1 contains: 1, 5/8
+fraction1 contains: 0, 13/8
+```
+
+#### Complexity
+
+Constant [O(1)]
+
+#### Data races 
+
+If the quotient is 0 (therefore the fraction is in fractional form), short circuits. 
+Concurrently converting the fraction is safe. 
+
+#### Exception safety 
+
+No-throw guarantee: This method never throws exceptions. 
+The copy construction or assignment of the returned iterator is also guaranteed to never throw.
