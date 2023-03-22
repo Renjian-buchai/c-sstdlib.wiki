@@ -69,6 +69,7 @@ Externally mutable
 | [toFraction](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#sstdfractiontofraction) | Converts mixed number to fractional form | 
 | toMixed | Converts fraction to mixed number | 
 | toDec | Converts fraction to a floating point number | 
+| fromDec | Converts a floating point number to a fraction | 
 | printMixed | Prints fraction as a mixed number | 
 | printFraction | Prints fraction in fractional form | 
 | simplify | Simplifies fraction | 
