@@ -126,7 +126,7 @@ Output:
 1, 1 / 2 
 ```
 
-**Exceptions: **
+<b>Exceptions:</b> 
 
 Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 when created with constructor. 
 
@@ -134,11 +134,11 @@ Throws std::invalid_argument exception "DivideBy0Error" when denominator is 0 wh
 
 Converts mixed number to fractional form. Short circuits immediately if already in fractional form. 
 
-**Parameters: **
+<b>Parameters:</b>
 
 Null
 
-**Return value:  **
+<b>Return value:</b> 
 
 Null
 
@@ -174,16 +174,16 @@ fraction1 contains: 1, 5/8
 fraction1 contains: 0, 13/8
 ```
 
-**Complexity: **
+<b>Complexity:</b>
 
 Constant [O(1)]
 
-**Data races: **
+<b>Data races:</b>
 
 If the quotient is 0 (therefore the fraction is in fractional form), short circuits. 
 Concurrently converting the fraction is safe. 
 
-**Exception safety: **
+<b>Exception safety:</b>
 
 No-throw guarantee: This method never throws exceptions. 
 The copy construction or assignment of the returned iterator is also guaranteed to never throw.
