@@ -16,19 +16,15 @@ List of utility included:
 - Character output in fractional (and improper fractional) form,
 - Character output in mixed form, and
 - Simplification of fractions.
+- Conversion of floating point numbers to fractions 
+- Methods that mutate the individual fractions 
 
 Operations included:
 - Adding      (fraction to fraction, int to fraction, fraction to int),
 - Subtracting (fraction from fraction, int from fraction, fraction from int),
 - Multiplying (fraction by fraction, fraction by int, int by fraction), and
 - Dividing    (Fraction by fraction, fraction by int, int by fraction).
-Of the above, fractions are simplified automatically by default.
-
-Things to implement in the future: 
-- Conversion of floating point numbers to fractions 
-- A way to disable simplification of fractions 
-- Add equivalent methods into the class itself 
-- Make a fraction type that is not externally mutable 
+Of the above, fractions are simplified by default.
 
 # Table of contents 
 
@@ -36,10 +32,10 @@ Things to implement in the future:
 - Fraction 
 
 ## Functions 
-- fractionAdd 
-- fractionSub
-- fractionMult
-- fractionDiv
+- add 
+- sub
+- mult
+- div
 
 # Classes 
 
@@ -63,16 +59,23 @@ Externally mutable
 - Attributes of the class can be modified and accessed externally. 
 
 ### Methods 
-| Method name | Actions | 
-|---|---| 
+| Method name | Actions | Notes | 
+|---|---|---|
 | [(Constructor)](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#stdfractionfraction) | Constructs fraction | 
 | [toFraction](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp#sstdfractiontofraction) | Converts mixed number to fractional form | 
 | toMixed | Converts fraction to mixed number | 
 | toDec | Converts fraction to a floating point number | 
 | fromDec | Converts a floating point number to a fraction | 
-| printMixed | Prints fraction as a mixed number | 
-| printFraction | Prints fraction in fractional form | 
+| printMixed | Prints fraction as a mixed number | Only defined if <sstd/printCont.hpp> is included. 
+| printFraction | Prints fraction in fractional form | Only defined if <sstd/printCont.hpp> is included. 
 | simplify | Simplifies fraction | 
+| add | Adds a fraction to another fraction/integral. | 
+| sub | Subtracts an integral/fraction from a fraction/integral. | 
+| mult | Multiplies a fraction by a fraction/integral. | 
+| div | Divides a fraction by a fraction/integral. | 
+| getNum | Returns numerator. | 
+| getDen | Returns denominator. | 
+| getQuo | Returns quotient. | 
 
 ### sstd::fraction::fraction 
 
@@ -188,3 +191,11 @@ Concurrently converting the fraction is safe.
 
 No-throw guarantee: This method never throws exceptions. 
 The copy construction or assignment of the returned iterator is also guaranteed to never throw.
+
+### sstd::fraction::toMixed
+
+Converts a fraction to a mixed number. Short circuits immediately if fraction is already a mixed number. 
+
+<b> Parameters </b> 
+
+Null 
