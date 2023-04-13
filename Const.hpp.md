@@ -1,4 +1,4 @@
-Header containing common constants. 
+Header containing common constants to 100 decimal places. 
 
 # Table of contents 
 
