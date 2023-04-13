@@ -24,7 +24,7 @@ The headers are placed in a strict heirarchical system. This means that the foll
   - [fraction.hpp](https://github.com/Renjian-buchai/c-sstdlib/wiki/fraction.hpp)
   - matrix.hpp 
   - mathutils.hpp
-  - const.hpp
+  - [const.hpp](https://github.com/Renjian-buchai/c-sstdlib/wiki/Const.hpp)
   - conversion.hpp 
 - Except.hpp 
   - invCall.hpp 
